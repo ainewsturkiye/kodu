@@ -235,7 +235,7 @@
         </div>
         <div class="field">
           <label for="model">Model Adı</label>
-          <input id="model" type="text" placeholder="Örn: gemini-2.5-flash" />
+          <input id="model" type="text" placeholder="Örn: gemini-3.5-flash-lite" />
         </div>
         <div class="field">
           <label for="api-key">API Anahtarı</label>
@@ -260,10 +260,10 @@
   </div>
 
   <script>
-    const STORAGE_KEY = "kodu_single_html_v1";
+    const STORAGE_KEY = "kodu_single_html_v2";
     const SYSTEM_PROMPT = "Sen KODU adında kısa, net ve kod odaklı bir asistansın. Mümkünse Türkçe ve öz yanıt ver.";
     const DEFAULTS = {
-      gemini: { label: "Gemini", model: "gemini-2.5-flash" },
+      gemini: { label: "Gemini", model: "gemini-3.5-flash-lite" },
       openai: { label: "ChatGPT", model: "gpt-4o-mini" },
       anthropic: { label: "Claude", model: "claude-3-5-haiku-latest" },
       deepseek: { label: "DeepSeek", model: "deepseek-chat" }

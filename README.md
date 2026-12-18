@@ -8,7 +8,7 @@
 
 * **Sıfır Sunucu & Sıfır Kota:** Statik HTML/CSS/JS mimarisi sayesinde Hugging Face Space CPU Basic kotası veya Docker/VPS maliyeti yoktur.
 * **Çoklu Sağlayıcı Desteği:**
-  * **Google Gemini** (`gemini-2.5-flash` varsayılan)
+  * **Google Gemini** (`gemini-3.5-flash-lite` varsayılan)
   * **ChatGPT / OpenAI** (`gpt-4o-mini` varsayılan)
   * **Claude / Anthropic** (`claude-3-5-haiku-latest` varsayılan)
   * **DeepSeek** (`deepseek-chat` varsayılan)
